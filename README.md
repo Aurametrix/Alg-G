@@ -218,6 +218,8 @@ a few repos
 
 [MIDAS](https://github.com/steve0hh/midas)  - edge stream anomaly detection 
 
+[Plain-auth](https://github.com/Plain-Org/plain-auth) - authentication library
+
 [GO+ for data science](https://github.com/qiniu/goplus)
 
 [Kekkai](https://github.com/catatsuy/kekkai) - Go tool for file integrity monitoring. Detects unauthorized file modifications caused by OS command injection and other attacks by recording file hashes during deployment and verifying them periodically.
